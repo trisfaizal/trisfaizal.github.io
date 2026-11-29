@@ -28,12 +28,12 @@
 	--card-shadow: 0 1px 2px rgba(17, 17, 17, 0.03), 0 6px 20px -8px rgba(17, 17, 17, 0.06);
 	--card-shadow-hover: 0 2px 4px rgba(17, 17, 17, 0.04), 0 18px 44px -14px rgba(17, 17, 17, 0.12);
 
-	/* Ambient light fields (muted, sophisticated — not decoration) */
+	/* Ambient light fields (muted, sophisticated, not decoration) */
 	--ambient-1: rgba(0, 184, 107, 0.10); /* emerald accent light */
 	--ambient-2: rgba(99, 102, 241, 0.07); /* soft indigo */
 	--ambient-3: rgba(245, 158, 11, 0.055); /* soft amber */
 
-	/* Category gradient system (muted, editorial — never neon) */
+	/* Category gradient system (muted, editorial, never neon) */
 	--gradient-digital: linear-gradient(135deg, #6b8cf0 0%, #8b7bd8 100%); /* soft blue → violet */
 	--gradient-software: linear-gradient(135deg, #9d7fe0 0%, #c579c9 100%); /* soft violet → magenta */
 	--gradient-infrastructure: linear-gradient(135deg, #f0b45c 0%, #ec8f52 100%); /* soft amber → orange */
@@ -75,16 +75,16 @@ html[data-theme="dark"] {
 	--shadow-color: rgba(0, 0, 0, 0.3);
 	--shadow-hover-color: rgba(0, 0, 0, 0.4);
 
-	/* Premium layered card shadow tokens (dark — deeper, still soft) */
+	/* Premium layered card shadow tokens (dark: deeper, still soft) */
 	--card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px -10px rgba(0, 0, 0, 0.5);
 	--card-shadow-hover: 0 2px 6px rgba(0, 0, 0, 0.35), 0 22px 52px -16px rgba(0, 0, 0, 0.65);
 
-	/* Ambient light fields (dark — slightly brighter to read against charcoal) */
+	/* Ambient light fields (dark: slightly brighter to read against charcoal) */
 	--ambient-1: rgba(0, 207, 118, 0.12);
 	--ambient-2: rgba(129, 140, 248, 0.10);
 	--ambient-3: rgba(245, 158, 11, 0.07);
 
-	/* Category gradients (dark — a touch more luminous, still muted) */
+	/* Category gradients (dark: a touch more luminous, still muted) */
 	--gradient-digital: linear-gradient(135deg, #7d9bf5 0%, #9d8ce8 100%);
 	--gradient-software: linear-gradient(135deg, #ad8ff0 0%, #d488d8 100%);
 	--gradient-infrastructure: linear-gradient(135deg, #f5bd6b 0%, #f09a5e 100%);
@@ -150,7 +150,7 @@ body {
 	scroll-margin-top: 100px;
 }
 
-/* Atmospheric background grid pattern (very subtle — ambient structure only) */
+/* Atmospheric background grid pattern (very subtle: ambient structure only) */
 body::before {
 	position: fixed;
 	inset: 0;
@@ -166,7 +166,7 @@ body::before {
 	mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.28) 0%, rgba(0, 0, 0, 0.07) 42%, transparent 78%);
 }
 
-/* Ambient light + faint grain — calm depth, never decoration */
+/* Ambient light + faint grain: calm depth, never decoration */
 body::after {
 	position: fixed;
 	inset: 0;
@@ -562,7 +562,7 @@ html[data-theme="dark"] .site-header.is-scrolled {
 	/*
 	 * justify-content: space-between pushes the social section to the bottom
 	 * of #main, so extra viewport space (on tall screens) distributes
-	 * BETWEEN hero and social — not between social and footer.
+	 * BETWEEN hero and social, not between social and footer.
 	 * This keeps icons → footer at exactly the explicit margin-bottom value.
 	 */
 	justify-content: space-between;
@@ -877,7 +877,7 @@ html[data-theme="dark"] .hero-iso-dark {
 }
 
 /*
- * TRISF System Diagram — the Hero identity object.
+ * TRISF System Diagram: the Hero identity object.
  * Digital → Software → Infrastructure, expressed as premium stacked nodes
  * in the same visual language as the FOCUS cards (surface / ambient light / depth).
  */
@@ -1095,7 +1095,7 @@ html[data-theme="dark"] .system-node[data-node="infrastructure"] { --node-color:
 }
 
 /* ---------------------------------------------------- */
-/* FOCUS SECTION — Three-Panel Grid                      */
+/* FOCUS SECTION: Three-Panel Grid                      */
 /* ---------------------------------------------------- */
 
 .focus-section {
@@ -1143,7 +1143,7 @@ html[data-theme="dark"] .system-node[data-node="infrastructure"] { --node-color:
 	text-align: center;
 }
 
-/* --- Focus Grid — Three Columns --- */
+/* --- Focus Grid: Three Columns --- */
 .focus-grid {
 	display: grid;
 	grid-template-columns: repeat(3, 1fr);
@@ -1153,7 +1153,7 @@ html[data-theme="dark"] .system-node[data-node="infrastructure"] { --node-color:
 
 /* --- Focus Panel Card --- */
 .focus-panel {
-	/* Accent property — overridden per card below */
+	/* Accent property: overridden per card below */
 	--panel-accent: #4F46E5;
 
 	position: relative;
@@ -1447,7 +1447,7 @@ html[data-theme="dark"] .system-row:focus-visible {
 	gap: 12px;
 	flex: 1;
 	min-width: 0;
-	/* Horizontal shift applied to body only — keeps border stable */
+	/* Horizontal shift applied to body only to keep border stable */
 	transform: translateX(0);
 	transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
@@ -1583,7 +1583,7 @@ html[data-theme="dark"] .system-artwork {
 	transform: translateY(-50%) scale(1);
 }
 
-/* Reduced motion — keep color change, remove all movement */
+/* Reduced motion: keep color change, remove all movement */
 @media (prefers-reduced-motion: reduce) {
 	.system-row,
 	.system-row-body,
@@ -1614,7 +1614,7 @@ html[data-theme="dark"] .system-artwork {
 .system-row[data-accent="software"]      { --sys-accent: #9333EA; }
 .system-row[data-accent="infrastructure"] { --sys-accent: #C46A00; }
 
-/* Dark theme — slightly lighter / more readable on dark backgrounds */
+/* Dark theme: slightly lighter / more readable on dark backgrounds */
 html[data-theme="dark"] .system-row[data-accent="digital"]       { --sys-accent: #818CF8; }
 html[data-theme="dark"] .system-row[data-accent="software"]      { --sys-accent: #C084FC; }
 html[data-theme="dark"] .system-row[data-accent="infrastructure"] { --sys-accent: #FBA448; }
@@ -2701,7 +2701,7 @@ html.js-enabled .approach-section.is-visible .approach-step-item[data-step="4"] 
 	z-index: 1;
 }
 
-/* Barely-there local ambient light — prevents flatness, not consciously noticed */
+/* Barely-there local ambient light prevents flatness, not consciously noticed */
 .about-container::before {
 	content: "";
 	position: absolute;
@@ -2720,7 +2720,7 @@ html[data-theme="dark"] .about-container::before {
 }
 
 /*
- * About panel — editorial statement surface.
+ * About panel: editorial statement surface.
  * Same visual language as FOCUS/Hero, but quieter and more open:
  * calmer opaque surface, lighter blur, softer shadow, restrained hover.
  */
@@ -3283,10 +3283,10 @@ html[data-theme="dark"] .about-glass-panel {
 
 /* Tablet Responsive */
 /* ---------------------------------------------------- */
-/* RESPONSIVE ADJUSTMENTS — Focus Panel Grid            */
+/* RESPONSIVE ADJUSTMENTS: Focus Panel Grid            */
 /* ---------------------------------------------------- */
 
-/* WIDE TABLET (768px – 1023px) — 3 cols still, tighter */
+/* WIDE TABLET (768px – 1023px): 3 cols still, tighter */
 @media (max-width: 1023px) {
 	.focus-grid {
 		gap: clamp(12px, 1.5vw, 18px);
@@ -3299,7 +3299,7 @@ html[data-theme="dark"] .about-glass-panel {
 	}
 }
 
-/* NARROW TABLET (768px – 900px) — 2 columns */
+/* NARROW TABLET (768px – 900px): 2 columns */
 @media (max-width: 900px) {
 	.focus-grid {
 		grid-template-columns: repeat(2, 1fr);
@@ -3312,7 +3312,7 @@ html[data-theme="dark"] .about-glass-panel {
 	}
 }
 
-/* MOBILE (<= 767px) — single column */
+/* MOBILE (<= 767px): single column */
 @media (max-width: 767px) {
 	.focus-header {
 		margin-bottom: clamp(20px, 4vw, 28px);

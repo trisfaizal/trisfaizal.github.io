@@ -232,7 +232,7 @@ if (!reducedMotion) {
 		const vh = window.innerHeight;
 		const vw = window.innerWidth;
 
-		// 1. (Focus choreography removed — editorial layout is static)
+		// 1. (Focus choreography removed: editorial layout is static)
 
 		// 2. APPROACH Timeline Scroll Progress & Step Activation
 		if (approachSectionEl) {

@@ -62,6 +62,11 @@ if ('IntersectionObserver' in window && !reducedMotion) {
 const themeToggleButtons = document.querySelectorAll('.theme-toggle');
 
 const getPreferredTheme = () => {
+	const urlParams = new URLSearchParams(window.location.search);
+	const themeParam = urlParams.get('theme');
+	if (themeParam === 'dark' || themeParam === 'light') {
+		return themeParam;
+	}
 	const savedTheme = localStorage.getItem('theme');
 	if (savedTheme) {
 		return savedTheme;

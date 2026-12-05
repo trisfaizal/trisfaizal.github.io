@@ -77,6 +77,11 @@ const getPreferredTheme = () => {
 const setTheme = (theme) => {
 	document.documentElement.setAttribute('data-theme', theme);
 	localStorage.setItem('theme', theme);
+
+	const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+	if (themeColorMeta) {
+		themeColorMeta.setAttribute('content', theme === 'dark' ? '#0d0f13' : '#fbfaf6');
+	}
 	
 	themeToggleButtons.forEach(button => {
 		button.innerHTML = theme === 'dark' ? `
@@ -126,6 +131,39 @@ if (mobileMenuToggle && primaryMenu) {
 			mobileMenuToggle.focus();
 		}
 	});
+
+	// Close menu when clicking outside header
+	document.addEventListener('click', (e) => {
+		if (
+			primaryMenu.classList.contains('is-open') &&
+			!e.target.closest('.site-header')
+		) {
+			mobileMenuToggle.setAttribute('aria-expanded', 'false');
+			primaryMenu.classList.remove('is-open');
+		}
+	});
+}
+
+// Scroll-spy for Home vs About section on landing page
+const aboutSection = document.getElementById('about');
+if (aboutSection && primaryMenu) {
+	const homeLink = primaryMenu.querySelector('a[href="./"]');
+	const aboutLink = primaryMenu.querySelector('a[href="#about"]');
+	if (homeLink && aboutLink) {
+		const updateActiveNav = () => {
+			const aboutRect = aboutSection.getBoundingClientRect();
+			const inAbout = aboutRect.top <= window.innerHeight * 0.45 && aboutRect.bottom >= 120;
+			if (inAbout) {
+				homeLink.removeAttribute('aria-current');
+				aboutLink.setAttribute('aria-current', 'page');
+			} else {
+				aboutLink.removeAttribute('aria-current');
+				homeLink.setAttribute('aria-current', 'page');
+			}
+		};
+		window.addEventListener('scroll', updateActiveNav, { passive: true });
+		updateActiveNav();
+	}
 }
 
 // Desktop & Mobile Scroll Transforming Navbar

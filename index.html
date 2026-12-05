@@ -25,7 +25,7 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<link
-		href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@700&display=swap"
+		href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
 		rel="stylesheet" />
 	<link rel="icon"
 		href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23fafaf9' stroke='%23e4e4e3' stroke-width='2'/%3E%3Cpath d='M23 31h54M23 50h35M23 69h54' stroke='%2300b86b' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E" />
@@ -99,10 +99,12 @@
 				<span class="tech-marker" style="top: -24px; right: 0;">+</span>
 				<div class="hero-grid">
 					<div class="hero-left">
-						<h1 class="hero-headline"><span class="nowrap">Building reliable systems.</span><br /><span class="nowrap">Shipping useful ideas.</span></h1>
-						<p class="hero-description"><span class="nowrap">The best ideas are the ones that become reality.</span><br />Where concepts evolve into meaningful solutions.</p>
-						<a href="https://project.trisf.my.id/" target="_blank" rel="noopener noreferrer"
-							class="cta-button">Explore Projects <span class="cta-arrow" aria-hidden="true">↗</span></a>
+						<h1 class="hero-headline"><span class="nowrap-desktop">Building reliable systems.</span><br /><span class="nowrap-desktop">Shipping useful ideas.</span></h1>
+						<p class="hero-description"><span class="nowrap-desktop">The best ideas are the ones that become reality.</span><br />Where concepts evolve into meaningful solutions.</p>
+						<div class="hero-actions">
+							<a href="#focus" class="cta-button">Explore Capabilities <span class="cta-arrow" aria-hidden="true">↓</span></a>
+							<a href="./contact/" class="cta-button cta-button-ghost">Get in Touch <span class="cta-arrow" aria-hidden="true">↗</span></a>
+						</div>
 					</div>
 					<div class="hero-right">
 						<div class="hero-system" role="img" aria-label="TRISF system layers: Digital, built on Software, running on Infrastructure">
@@ -208,7 +210,7 @@
 			</div>
 		</section>
 
-		<section class="focus-section reveal">
+		<section class="focus-section reveal" id="focus">
 			<!-- Focus Header: above the panel grid, no outer container -->
 			<div class="focus-header">
 				<div class="section-header">
@@ -224,7 +226,7 @@
 			<div class="focus-grid">
 
 				<!-- 01 Digital -->
-				<a href="#" class="focus-panel" data-accent="digital" tabindex="0">
+				<article class="focus-panel" data-accent="digital">
 					<div class="focus-panel-content">
 						<div class="focus-panel-meta">
 							<span class="focus-panel-number">01</span>
@@ -243,10 +245,10 @@
 						</picture>
 					</div>
 					<div class="focus-panel-atmos" aria-hidden="true"></div>
-				</a>
+				</article>
 
 				<!-- 02 Software -->
-				<a href="#" class="focus-panel" data-accent="software" tabindex="0">
+				<article class="focus-panel" data-accent="software">
 					<div class="focus-panel-content">
 						<div class="focus-panel-meta">
 							<span class="focus-panel-number">02</span>
@@ -265,10 +267,10 @@
 						</picture>
 					</div>
 					<div class="focus-panel-atmos" aria-hidden="true"></div>
-				</a>
+				</article>
 
 				<!-- 03 Infrastructure -->
-				<a href="#" class="focus-panel" data-accent="infrastructure" tabindex="0">
+				<article class="focus-panel" data-accent="infrastructure">
 					<div class="focus-panel-content">
 						<div class="focus-panel-meta">
 							<span class="focus-panel-number">03</span>
@@ -287,7 +289,7 @@
 						</picture>
 					</div>
 					<div class="focus-panel-atmos" aria-hidden="true"></div>
-				</a>
+				</article>
 			</div>
 		</section>
 
